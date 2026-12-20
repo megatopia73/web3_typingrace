@@ -1,0 +1,1 @@
+CREATE TABLE challenges (nonce TEXT PRIMARY KEY, address TEXT NOT NULL, expires INTEGER NOT NULL);

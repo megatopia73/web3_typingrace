@@ -1,0 +1,1 @@
+CREATE TABLE rooms (id TEXT PRIMARY KEY, host TEXT NOT NULL, guest TEXT, passage TEXT NOT NULL, start INTEGER, hostFinish INTEGER, guestFinish INTEGER, hostErrors INTEGER, guestErrors INTEGER, created INTEGER NOT NULL);
