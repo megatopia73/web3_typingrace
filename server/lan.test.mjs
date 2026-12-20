@@ -10,7 +10,7 @@ import {getBase58Decoder} from '@solana/kit';
 import {selectInterface,identityFor,joinFile,raceHost} from './lan.mjs';
 import bridge from './lan-client.cjs';
 import {createStore} from './store.mjs';
-import {appFor} from './start.mjs';
+import {appFor} from './app.mjs';
 import {localSettings} from './mainnet-local.mjs';
 import {walletOptions,watchWallet,authenticateWallet,selectedWallet} from '../app/wallet.mjs';
 

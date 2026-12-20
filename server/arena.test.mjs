@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
 import {randomBytes} from 'node:crypto';
-import {appFor} from './start.mjs';
+import {appFor} from './app.mjs';
 import {createStore} from './store.mjs';
 import {decodeKey,keyFor} from './devnet-chain.mjs';
 import {request} from './test-http.mjs';

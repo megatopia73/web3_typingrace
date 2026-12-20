@@ -9,7 +9,7 @@ import {parseEnv} from 'node:util';
 import {join} from 'node:path';
 import fs from 'node:fs';
 import bridge from './lan-client.cjs';
-import {appFor} from './start.mjs';
+import {appFor} from './app.mjs';
 import {createStore} from './store.mjs';
 import {localSettings} from './mainnet-local.mjs';
 

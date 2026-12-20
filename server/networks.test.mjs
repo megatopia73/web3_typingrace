@@ -5,7 +5,7 @@ import {randomBytes} from 'node:crypto';
 import {mkdtemp,rm} from 'node:fs/promises';
 import {join} from 'node:path';
 import {tmpdir} from 'node:os';
-import {appFor} from './start.mjs';
+import {appFor} from './app.mjs';
 import {localSettings} from './mainnet-local.mjs';
 import {createStore} from './store.mjs';
 import {clusters,networkConfig} from './networks.mjs';

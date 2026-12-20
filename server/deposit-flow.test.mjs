@@ -8,7 +8,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {setImmediate as nextTurn} from 'node:timers/promises';
 import {createStore} from './store.mjs';
-import {appFor} from './start.mjs';
+import {appFor} from './app.mjs';
 import {createChain,decodeKey,encode58,keyFor} from './devnet-chain.mjs';
 import {signDeposit} from '../app/devnet-wallet.mjs';
 

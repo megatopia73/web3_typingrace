@@ -16,7 +16,7 @@ import {assets,transferApp} from './transfer/http.mjs';
 import {validatePair,compileIntent,checkWire} from './transfer/policy.mjs';
 import {walletClient} from '../app/transfer/phantom.mjs';
 import {createStore} from './store.mjs';
-import {appFor} from './start.mjs';
+import {appFor} from './app.mjs';
 
 const base58=b=>getBase58Decoder().decode(b);
 const origin='http://127.0.0.1:4181';

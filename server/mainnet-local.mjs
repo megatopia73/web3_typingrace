@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import {parseEnv} from 'node:util';
 import {fileURLToPath} from 'node:url';
-import {appFor} from './start.mjs';
+import {appFor} from './app.mjs';
 import {createStore} from './store.mjs';
 
 export function localSettings(source=process.env,file={}){
